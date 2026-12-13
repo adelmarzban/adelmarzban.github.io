@@ -2,7 +2,7 @@ layout: page title: Contact permalink: /contact/
 Get In Touch
 I am open to research collaborations, speaking engagements, and mentorship opportunities. Please feel free to reach out.
 
-📧 Email: AdelMarzban@gmail.com
+📧 Email: 
 
 💼 LinkedIn: https://www.linkedin.com/in/adelmarzban
 
